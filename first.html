@@ -1,0 +1,147 @@
+<HTML lang="ru">
+<HEAD>
+<meta name="Description" content="Статьи на темы &quot;Моя анкета&quot; и &quot; Мое хобби&quot;, листинг программы на языке Python">
+<meta name="Keywords" content="анкета, хобби, программирование, волейбол, английский, код">
+<TITLE> ИС-О-26 </TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFEBCD">
+<A NAME="top"></A>
+<P><A HREF="links.html">Мои ссылки</A> |
+<A HREF="tab.html">Таблица</A> |
+<A HREF="karta.html">Карта</A> |
+<A HREF="#hobby">К разделу «Мое хобби»</A> |
+<A HREF="#programming">К разделу «Программирование»</A></P>
+<font color = green face = "ARIAL"><H1><B>Мои анкетные данные</B></H1><BR></font>
+<PRE><font size = 4 color = black face = "ARIAL"><P ALIGN=left>
+<HR ALIGN="left" SIZE="1" WIDTH="87%">
+    Я студент <U><I>первого</I></U> курса направления <font color = green><B>«Информационные технологии»</B></font>, и сейчас я активно совмещаю 
+учебу в вузе с развитием в сфере <U><I>программирования</I></U>. У меня сильная математическая база: аналитический склад ума и развитое 
+логическое мышление помогают мне легко осваивать такие сложные дисциплины, как линейная <font color = green><B>алгебра и матанализ</B></font>. 
+Этот математический фундамент позволяет мне глубоко понимать внутреннюю логику алгоритмов и структур данных, а не просто механически 
+зазубривать формулы.
+    Моим основным практическим инструментом является язык <U><I>Python</I></U>, которым я владею на уверенном уровне. Я регулярно применяю его 
+для автоматизации задач, написания скриптов и создания учебных проектов, активно используя базовые библиотеки и принципы ООП. Сочетание 
+навыков разработки на <U><I>Python</I></U> и крепкой подготовки в математике позволяет мне эффективно решать сложные вычислительные 
+задачи и дает отличный старт для будущего развития в <font color = green><B>Data Science или backend-разработке</B></font>.
+
+<HR ALIGN="left" SIZE="1" WIDTH="87%">
+
+</P></font></PRE>
+<A NAME="hobby"></A>
+<font color = green face = "ARIAL"><H1><B>Мое хобби</B></H1><BR></font>
+<PRE><font size = 4 color = black face = "ARIAL"><P ALIGN=left>
+<HR ALIGN="left" SIZE="1" WIDTH="87%">
+    Я совмещаю активный образ жизни с постоянным саморазвитием, и моим главным спортивным увлечением является <font color = green><B>волейбол</B></font>.
+Я регулярно тренируюсь и играю на позиции <font color = green><U><I>связующего (пассующего)</I></U></font>, что помогает мне развивать не только 
+<U><I>физическую выносливость</I></U>, но и <U><I>стратегическое мышление</I></U>. Волейбол для меня — это идеальный способ переключиться после 
+учебы, выплеснуть накопившуюся энергию и научиться чувствовать себя частью единого механизма, ведь здесь критически важны командная химия, 
+мгновенная реакция и взаимное доверие.
+    Помимо спорта, я серьезно увлекаюсь изучением <font color = green><B>английского языка</B></font>, стремясь довести его до уверенного 
+разговорного уровня. Чтобы процесс был максимально естественным и интересным, я полностью погружаюсь в языковую среду: смотрю англоязычных 
+блогеров на <U><I>YouTube</I></U>, разбираю подкасты и читаю статьи по программированию в оригинале. Это хобби помогает мне расширять кругозор, 
+свободно общаться с единомышленниками со всего мира и открывает доступ к передовым знаниям в сфере <font color = green><B>IT</B></font>.
+
+<HR ALIGN="left" SIZE="1" WIDTH="87%">
+
+</P></font></PRE>
+<A NAME="programming"></A>
+<font color = green face = "ARIAL"><H2><B>Программирование</B></H2><BR></font>
+<PRE><font size = 4 color = black face = "ARIAL">
+<font color = grey>from math import * </font>
+print(<font color = red> 'Введите Xbeg, Xend, Dx и Eps' </font>)
+xb = float(input(<font color = red> 'Xbeg=' </font>))
+xe = float(input(<font color = red> 'Xend=' </font>))
+dx = float(input(<font color = red> 'Dx=' </font>))
+eps = float(input(<font color = red> 'Eps=' </font>))
+print(<font color = red> "+────────+────────+─────+" </font>)
+print(<font color = red> "I    X   I   Y    I  N  I" </font>)
+print(<font color = red> "+────────+────────+─────+" </font>)
+xt = xb
+while xt &lt;= xe:
+    an = xt
+    n = 0
+    y = an
+    while True:
+        k=-(xt**2)*(2*n+1)/((2*n+2)*(2*n+3)**2)
+        an = an*k
+        y = y + an
+        n = n + 1
+        if abs(an) &lt; eps:
+            break
+    print(<font color = red> "I{0: 7.2f} I{1: 7.3f} I{2: 4} I" </font>.format(xt,y,n))
+    xt = xt + dx
+print(<font color = red> "+--------+--------+-----+" </font>)
+</font></PRE>
+
+<hr>
+<h2>Обратная связь и анкета посетителя</h2>
+
+<form action="mailto:ilabudanov3@gmail.com" method="post" enctype="text/plain">
+    <fieldset>
+        <legend><b>Ваши данные</b></legend>
+        
+        <p>
+            <label for="username">Ваше имя:</label><br>
+            <input type="text" id="username" name="username" size="30" placeholder="Введите имя" required>
+        </p>
+
+        <p>
+            <label for="useremail">Ваш Email:</label><br>
+            <input type="email" id="useremail" name="useremail" size="30" placeholder="example@mail.ru" required>
+        </p>
+
+        <p>
+            <label for="secret">Кодовое слово (пароль):</label><br>
+            <input type="password" id="secret" name="secret" size="20">
+        </p>
+
+        <p>
+            <b>Ваш статус:</b><br>
+            <input type="radio" id="student" name="status" value="student" checked>
+            <label for="student">Студент</label><br>
+            
+            <input type="radio" id="teacher" name="status" value="teacher">
+            <label for="teacher">Преподаватель</label><br>
+            
+            <input type="radio" id="guest" name="status" value="guest">
+            <label for="guest">Просто гость</label>
+        </p>
+
+        <p>
+            <b>Какие разделы сайта вам понравились? (можно выбрать несколько):</b><br>
+            <input type="checkbox" id="sec_about" name="liked" value="about me">
+            <label for="sec_about">Страница о себе</label><br>
+            
+            <input type="checkbox" id="sec_nature" name="liked" value="world of nature">
+            <label for="sec_nature">Мир природы (графика)</label><br>
+            
+            <input type="checkbox" id="sec_table" name="liked" value="table">
+            <label for="sec_table">Таблица интересов</label>
+        </p>
+
+        <p>
+            <label for="rating"><b>Оцените качество сайта:</b></label><br>
+            <select id="rating" name="rating">
+                <option value="5">Отлично (5)</option>
+                <option value="4">Хорошо (4)</option>
+                <option value="3">Удовлетворительно (3)</option>
+                <option value="2">Нужно доработать (2)</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="comment"><b>Ваш отзыв или пожелание:</b></label><br>
+            <textarea id="comment" name="comment" rows="4" cols="45" placeholder="Напишите ваше сообщение..."></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Отправить на почту">
+            <input type="reset" value="Очистить форму">
+        </p>
+    </fieldset>
+</form>
+
+<PRE><font size = 2.5 color = black face = "Times New Roman"><P ALIGN=right><I><U><A HREF="mailto:ilabudanov3@gmail.com">Студент группы ИС-О-26 Буданов И. Д.</A></U></I></P></font></PRE>
+<P ALIGN="right"><A HREF="#top">в начало страницы</A></P>
+</BODY>
+</HTML>
